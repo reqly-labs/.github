@@ -16,11 +16,11 @@ A modern HTTP client for testing and organizing API requests.
 
 The official website, documentation and project hub.
 
-### Future Projects
+### Roadmap
 
 - VS Code Extension
-- API Discovery Platform
-- Developer Productivity Tools
+- API Discovery
+- Additional Developer Tools
 
 ## Principles
 
